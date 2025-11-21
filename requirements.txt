@@ -1,0 +1,7 @@
+# Octra Wallet CLI Tool - Python Dependencies
+
+# Mnemonic generation and validation (BIP39)
+mnemonic==0.20
+
+# NaCl cryptography library (Ed25519 signing)
+PyNaCl==1.5.0
